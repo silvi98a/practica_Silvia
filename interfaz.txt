@@ -1,1 +1,2 @@
 Cambio 1: nuevo botón en la intertaz
+Cambio 2: mejorar estilos del menú
